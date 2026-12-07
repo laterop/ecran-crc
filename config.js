@@ -1,8 +1,8 @@
 // Repo GitHub qui stocke data.json
-// Laisse vide pour une détection automatique sur GitHub Pages (pseudo.github.io/nom-du-repo)
+// Renseigné en dur pour que l admin marche partout (GitHub Pages, Vercel, en local)
 window.CRC_CONFIG = {
-  GITHUB_OWNER: "",
-  GITHUB_REPO: "",
+  GITHUB_OWNER: "laterop",
+  GITHUB_REPO: "ecran-crc",
   BRANCH: "main"
 };
 (function(){
