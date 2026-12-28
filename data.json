@@ -10,7 +10,7 @@
   "resolution": "auto",
   "res_w": 435,
   "res_h": 430,
-  "reload": 1798469273449,
+  "reload": 1798469277630,
   "ville": "Montpellier",
   "lat": 43.6108,
   "lon": 3.8767,
@@ -239,5 +239,5 @@
   ],
   "vitesse": 140,
   "rotation": 7,
-  "updated_at": "2026-12-28T14:47:53.449Z"
+  "updated_at": "2026-12-28T14:47:57.630Z"
 }
