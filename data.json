@@ -1,7 +1,7 @@
 {
   "titre": "CRC MONTPELLIER",
   "sous_titre": "Aujourd'hui",
-  "style": "pull",
+  "style": "noelneige",
   "disposition": "carrousel",
   "cadre": false,
   "horloge": true,
@@ -10,7 +10,7 @@
   "resolution": "auto",
   "res_w": 435,
   "res_h": 430,
-  "reload": 1796044623471,
+  "reload": 1798469266958,
   "ville": "Montpellier",
   "lat": 43.6108,
   "lon": 3.8767,
@@ -239,5 +239,5 @@
   ],
   "vitesse": 140,
   "rotation": 7,
-  "updated_at": "2026-11-30T13:17:03.471Z"
+  "updated_at": "2026-12-28T14:47:46.958Z"
 }
